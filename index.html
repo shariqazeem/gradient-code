@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body { font-family: sans-serif; transition: 0.3s; padding: 2rem; }
+        body.dark { background: #111; color: #fff; }
+        body.light { background: #fff; color: #111; }
+        button { padding: 10px 20px; cursor: pointer; }
+    </style>
+</head>
+<body class="light">
+    <h1>Gradient Code</h1>
+    <p>Minimalist coding solutions.</p>
+    <button onclick="toggleTheme()">Toggle Dark Mode</button>
+
+    <script>
+        function toggleTheme() {
+            const body = document.body;
+            if (body.classList.contains('light')) {
+                body.classList.replace('light', 'dark');
+            } else {
+                body.classList.replace('dark', 'light');
+            }
+        }
+    </script>
+</body>
+</html>
